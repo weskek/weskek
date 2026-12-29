@@ -7,9 +7,9 @@
   </picture>
 </p>
 
-<p align="center">I build small tools with Python and learn Rust by tinkering.</p>
+<p align="center">I build tools with Python, explore Rust, and contribute to open source.</p>
 <p align="center">
   <a href="https://github.com/weskek/CQUPT_campus-auto-connect">Campus Connect</a> &nbsp; · &nbsp;
-  <a href="https://github.com/DEEIX-AI/winc-plugins/pull/103">Winc plugin fix #103</a>
+  <a href="https://github.com/DEEIX-AI/winc-plugins/pull/103">Windows fix for Winc’s Rust plugin</a> (PR #103 merged)
 </p>
 
