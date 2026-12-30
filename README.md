@@ -9,7 +9,13 @@
 
 <p align="center">I build tools with Python, explore Rust, and contribute to open source.</p>
 <p align="center">
-  <a href="https://github.com/weskek/CQUPT_campus-auto-connect">Campus Connect</a> &nbsp; · &nbsp;
-  <a href="https://github.com/DEEIX-AI/winc-plugins/pull/103">Windows fix for Winc’s Rust plugin</a> (PR #103 merged)
+  <a href="https://github.com/weskek/CQUPT_campus-auto-connect">Campus Connect</a> · Automatic campus network reconnection for Windows
 </p>
 
+<h3 align="center">Open source contributions</h3>
+<p align="center">
+  <a href="https://github.com/DEEIX-AI/Winc/pull/3348"><img src="https://img.shields.io/github/issues/detail/state/DEEIX-AI/Winc/3348?label=PR" alt="Winc PR #3348 status" align="middle"> Winc #3348</a> · Fix a UTF-8 panic in the terminal directory picker
+</p>
+<p align="center">
+  <a href="https://github.com/DEEIX-AI/winc-plugins/pull/103"><img src="https://img.shields.io/github/issues/detail/state/DEEIX-AI/winc-plugins/103?label=PR" alt="Winc Plugins PR #103 status" align="middle"> Winc Plugins #103</a> · Fix PowerShell quoting in the Rust plugin
+</p>
