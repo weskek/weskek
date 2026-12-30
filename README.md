@@ -14,6 +14,9 @@
 
 <h3 align="center">Open source contributions</h3>
 <p align="center">
+  <a href="https://github.com/DEEIX-AI/Winc/pull/3386"><img src="https://img.shields.io/github/issues/detail/state/DEEIX-AI/Winc/3386?label=PR" alt="Winc PR #3386 status" align="middle"> Winc #3386</a> · Keep selected terminals running when a workspace closes
+</p>
+<p align="center">
   <a href="https://github.com/DEEIX-AI/Winc/pull/3348"><img src="https://img.shields.io/github/issues/detail/state/DEEIX-AI/Winc/3348?label=PR" alt="Winc PR #3348 status" align="middle"> Winc #3348</a> · Fix a UTF-8 panic in the terminal directory picker
 </p>
 <p align="center">
