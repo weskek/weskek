@@ -12,13 +12,13 @@
   <a href="https://github.com/weskek/CQUPT_campus-auto-connect">Campus Connect</a> · Automatic campus network reconnection for Windows
 </p>
 
-<h3 align="center">Open source contributions</h3>
-<p align="center">
-  <a href="https://github.com/DEEIX-AI/Winc/pull/3386"><img src="https://img.shields.io/github/issues/detail/state/DEEIX-AI/Winc/3386?label=PR" alt="Winc PR #3386 status" align="middle"> Winc #3386</a> · Keep local terminals running and reconnect when the workspace reopens
-</p>
-<p align="center">
-  <a href="https://github.com/DEEIX-AI/Winc/issues/3345"><img src="https://img.shields.io/github/issues/detail/state/DEEIX-AI/Winc/3345?label=Issue" alt="Winc issue #3345 status" align="middle"> Winc #3345</a> · Reported a UTF-8 panic and <a href="https://github.com/DEEIX-AI/Winc/pull/3348">proposed a fix (#3348)</a> · Resolved in <a href="https://github.com/DEEIX-AI/Winc/pull/3375">#3375</a>
-</p>
-<p align="center">
-  <a href="https://github.com/DEEIX-AI/winc-plugins/pull/103"><img src="https://img.shields.io/github/issues/detail/state/DEEIX-AI/winc-plugins/103?label=PR" alt="Winc Plugins PR #103 status" align="middle"> Winc Plugins #103</a> · Fix PowerShell quoting in the Rust plugin
-</p>
+## Open Source Contributions
+
+**[DEEIX-AI / Winc](https://github.com/DEEIX-AI/Winc)**　`Rust`
+
+- 🟣 [#3386](https://github.com/DEEIX-AI/Winc/pull/3386)　Keep selected terminal sessions alive across workspace restarts.
+- 🟣 [#3345](https://github.com/DEEIX-AI/Winc/issues/3345)　Reported a UTF-8 panic and [proposed a fix](https://github.com/DEEIX-AI/Winc/pull/3348). Resolved in [#3375](https://github.com/DEEIX-AI/Winc/pull/3375).
+
+**[DEEIX-AI / winc-plugins](https://github.com/DEEIX-AI/winc-plugins)**　`PowerShell`
+
+- 🟣 [#103](https://github.com/DEEIX-AI/winc-plugins/pull/103)　Fix PowerShell regex escaping in the Rust plugin.
