@@ -16,9 +16,9 @@
 
 **[DEEIX-AI / Winc](https://github.com/DEEIX-AI/Winc)**　`Rust`
 
-- 🟣 [#3386](https://github.com/DEEIX-AI/Winc/pull/3386)　Keep selected terminal sessions alive across workspace restarts.
-- 🟣 [#3345](https://github.com/DEEIX-AI/Winc/issues/3345)　Reported a UTF-8 panic and [proposed a fix](https://github.com/DEEIX-AI/Winc/pull/3348). Resolved in [#3375](https://github.com/DEEIX-AI/Winc/pull/3375).
+<a href="https://github.com/DEEIX-AI/Winc/pull/3386"><img src="./assets/octicons/git-merge.svg" width="16" height="16" align="absmiddle" alt="Merged pull request" title="Merged pull request"> &nbsp;#3386</a>　Keep selected terminal sessions alive across workspace restarts.<br>
+<a href="https://github.com/DEEIX-AI/Winc/issues/3345"><img src="./assets/octicons/issue-closed.svg" width="16" height="16" align="absmiddle" alt="Closed issue" title="Closed issue"> &nbsp;#3345</a>　Reported a UTF-8 panic and [proposed a fix](https://github.com/DEEIX-AI/Winc/pull/3348). Resolved in [#3375](https://github.com/DEEIX-AI/Winc/pull/3375).
 
 **[DEEIX-AI / winc-plugins](https://github.com/DEEIX-AI/winc-plugins)**　`PowerShell`
 
-- 🟣 [#103](https://github.com/DEEIX-AI/winc-plugins/pull/103)　Fix PowerShell regex escaping in the Rust plugin.
+<a href="https://github.com/DEEIX-AI/winc-plugins/pull/103"><img src="./assets/octicons/git-merge.svg" width="16" height="16" align="absmiddle" alt="Merged pull request" title="Merged pull request"> &nbsp;#103</a>　Fix PowerShell regex escaping in the Rust plugin.

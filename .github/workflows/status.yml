@@ -1,0 +1,32 @@
+name: Refresh contribution icons
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - README.md
+      - .github/status.py
+      - .github/workflows/status.yml
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read public PR and issue states
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/status.py
+      - name: Publish changes only when needed
+        run: |
+          git diff --quiet -- README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh contribution icons" -- README.md
+          git push
