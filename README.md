@@ -7,10 +7,13 @@
   </picture>
 </p>
 
-<p align="center">I build tools with Python and contribute to Winc, a code editor written in Rust.</p>
-<p align="center">
-  <a href="https://github.com/weskek/CQUPT_campus-auto-connect">Campus Connect</a> · Automatic campus network reconnection for Windows
-</p>
+<p align="center"><samp>I build Python tools and contribute to Winc, a Rust editor.</samp></p>
+
+## Featured Project
+
+<a href="https://github.com/weskek/CQUPT_campus-auto-connect"><img src="./assets/octicons/repo.svg" width="16" height="16" align="absmiddle" alt=""> &nbsp;<strong>Campus Connect</strong></a>　`Python`　`Windows`
+
+Automatically reconnects to the CQUPT campus network when the connection drops.
 
 ## Open Source Contributions
 
