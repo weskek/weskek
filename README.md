@@ -9,12 +9,6 @@
 
 <p align="center"><samp>I build Python tools and contribute to Winc, a Rust editor.</samp></p>
 
-## Featured Project
-
-<a href="https://github.com/weskek/CQUPT_campus-auto-connect"><img src="./assets/octicons/repo.svg" width="16" height="16" align="absmiddle" alt=""> &nbsp;<strong>Campus Connect</strong></a>　`Python`　`Windows`
-
-Automatically reconnects to the CQUPT campus network when the connection drops.
-
 ## Open Source Contributions
 
 **[DEEIX-AI / Winc](https://github.com/DEEIX-AI/Winc)**　`Rust`
@@ -25,3 +19,9 @@ Automatically reconnects to the CQUPT campus network when the connection drops.
 **[DEEIX-AI / winc-plugins](https://github.com/DEEIX-AI/winc-plugins)**　`PowerShell`
 
 <a href="https://github.com/DEEIX-AI/winc-plugins/pull/103"><img src="./assets/octicons/git-merge.svg" width="16" height="16" align="absmiddle" alt="Merged pull request" title="Merged pull request"> &nbsp;#103</a>　Fix PowerShell regex escaping in the Rust plugin.
+
+## Featured Project
+
+<a href="https://github.com/weskek/CQUPT_campus-auto-connect"><img src="./assets/octicons/repo.svg" width="16" height="16" align="absmiddle" alt=""> &nbsp;<strong>Campus Connect</strong></a>　`Python`　`Windows`
+
+Automatically reconnects to the CQUPT campus network when the connection drops.
